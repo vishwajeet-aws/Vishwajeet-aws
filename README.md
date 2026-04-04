@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-# Hi, I am Vishwajeet Suryawanshi — Aspiring Cloud Engineer
+# Hi, I am Vishwajeet Suryawanshi  Aspiring Cloud Engineer
 
 I am pre-final year Engineering student building skills in Cloud, DevOps, and System Engineering
 with a goal to work as a Cloud Engineer in Germany as well as india.
